@@ -1,0 +1,49 @@
+﻿
+
+<input type="checkbox" title="Navigation menu" class="navbar-toggler" />
+
+<div class="nav-scrollable" onclick="document.querySelector('.navbar-toggler').click()">
+    <a class="navbar-brand">
+        <span class="d-none d-lg-block">
+            <img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="/image/profile.jpg" />
+        </span>
+    </a>
+    <nav class="flex-column">
+        <div class="nav-item">
+            <NavLink class="nav-link" href="/" Match="NavLinkMatch.All">
+                <p class="muli-bold sidebar-text">About</p>
+            </NavLink>
+        </div>
+
+        <div class="nav-item">
+            <NavLink class="nav-link" href="/experience">
+                <p class="muli-bold sidebar-text">Experience</p>
+            </NavLink>
+        </div>
+
+        <div class="nav-item">
+            <NavLink class="nav-link" href="/interests">
+                <p class="muli-bold sidebar-text">Interests</p>
+            </NavLink>
+        </div>
+
+        <div class="nav-item">
+            <NavLink class="nav-link" href="/awards">
+                <p class="muli-bold sidebar-text">Awards</p>
+            </NavLink>
+        </div>
+
+        <div class="nav-item">
+            <NavLink class="nav-link" href="/education">
+                <p class="muli-bold sidebar-text">Education</p>
+            </NavLink>
+        </div>
+
+        <div class="nav-item">
+            <NavLink class="nav-link" href="/skills">
+                <p class="muli-bold sidebar-text">Skills</p>
+            </NavLink>
+        </div>
+    </nav>
+</div>
+

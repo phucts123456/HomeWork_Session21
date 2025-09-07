@@ -1,0 +1,16 @@
+﻿<div class="experience-detail-container">
+    <h2 class="experience-detail_job-title saira-extra-condensed-bold">@JobTitle <span class="experience-detail_time muli-regular text-orange">@Time</span></h2>
+    <h3 class="experience-detail_company-name saira-extra-condensed-bold">@CompanyName</h3>
+    <p class="text-description saira-extra-condensed-bold">@Description</p>
+</div>
+
+@code {
+    [Parameter]
+    public required string JobTitle { get; set; }
+    [Parameter]
+    public required string CompanyName { get; set; }
+    [Parameter]
+    public required string Description { get; set; }
+    [Parameter]
+    public required string Time { get; set; }
+}

@@ -1,0 +1,21 @@
+﻿.experience-detail_job-title {
+    font-size: 32px;
+    line-height: 38px;
+    font-weight: 700;
+    color: rgb(195, 190, 182);
+    text-transform: uppercase;
+}
+.experience-detail_company-name {
+    font-size: 24px;
+    line-height: 46px;
+    font-weight: 500;
+    color: rgb(158, 150, 137);
+}
+.experience-detail-container {
+    margin-top: 30px;
+}
+.experience-detail_time {
+    font-size: 16px;
+    line-height: 24px;
+    float: right;
+}

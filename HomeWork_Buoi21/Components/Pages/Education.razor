@@ -1,0 +1,52 @@
+﻿@page "/Education"
+@using HomeWork_Buoi21.Components.Layout
+@attribute [StreamRendering]
+
+<PageTitle>Education</PageTitle>
+
+<div class="container">
+
+    <div class="vertical-centered section">
+        <div class="container">
+            <h1 class="title saira-extra-condensed-bold">Education</h1>
+            @foreach (var education in educationList)
+            {
+                <EducationDetail Time="@education.Time"
+                    SchoolName="@education.SchoolName"
+                    Degree="@education.Degree"
+                    Major="@education.Major"
+                    GPA="@education.GPA" />
+            }
+        </div>
+    </div>
+
+</div>
+@code {
+    List<EducationDetail> educationList = new List<EducationDetail>
+    {
+        new EducationDetail 
+        { 
+            GPA="3.23", 
+            Time= "August 2006 - May 2010", 
+            SchoolName = "University of Colorado Boulder",
+            Degree = "Intelitec Solutions", 
+            Major = "Bring to the table win-win survival strategies to ensure proactive domination. At the end of the day, going forward, a new normal that has evolved from generation X is on the runway heading towards a streamlined cloud solution. User generated content in real-time will have multiple touchpoints for offshoring." 
+        },
+        new EducationDetail
+        {
+            GPA="3.56", 
+            Time= "August 2002 - May 2006", 
+            SchoolName = "James Buchanan High School", 
+            Degree = "Intelitec Solutions", 
+            Major = "Capitalize on low hanging fruit to identify a ballpark value added activity to beta test. Override the digital divide with additional clickthroughs from DevOps. Nanotechnology immersion along the information highway will close the loop on focusing solely on the bottom line." 
+        }
+    };
+    public class EducationDetail
+    {
+        public required string SchoolName { get; set; }
+        public required string Degree { get; set; }
+        public required string Major { get; set; }
+        public required string GPA { get; set; }
+        public required string Time { get; set; }
+    }
+}

@@ -1,0 +1,32 @@
+﻿@page "/Awards"
+
+<PageTitle>Awards</PageTitle>
+
+
+<div class="vertical-centered">
+    <div class="container">
+        <h1 class="title saira-extra-condensed-bold">Awards</h1>
+        <div>
+
+        </div>
+        <div style="margin-top: 10px;">
+            @foreach (var award in awards)
+            {
+                <div><i class="fas fa-trophy check-icons text-warning" style="margin-right: 5px"></i><span class="text-grey">@award</span></div>
+            }
+        </div>
+    </div>
+</div>
+
+@code {
+    List<string> awards = new List<string>
+    {
+        "Google Analytics Certified Developer",
+        "Mobile Web Specialist - Google Certification",
+        "1 st Place - University of Colorado Boulder - Emerging Tech Competition 2009",
+        "1 st Place - University of Colorado Boulder - Adobe Creative Jam 2008 (UI Design Category)",
+        "2 nd Place - University of Colorado Boulder - Emerging Tech Competition 2008",
+        "1 st Place - James Buchanan High School - Hackathon 2006",
+        "1 st Place - James Buchanan High School - Hackathon 2006",
+    };
+}

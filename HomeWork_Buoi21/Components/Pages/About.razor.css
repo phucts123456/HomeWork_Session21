@@ -1,0 +1,20 @@
+﻿.circle-grey {
+    display: inline-block;
+    width: 60px;
+    height: 60px;
+    background-color: #3c4144;
+    color: white;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 30px;
+    font-weight: bold;
+    margin-right: 20px;
+}
+
+.circle-grey i {
+    transform: translateY(47%);
+}
+
+.circle-grey:hover {
+    background-color: #cc7553;
+}

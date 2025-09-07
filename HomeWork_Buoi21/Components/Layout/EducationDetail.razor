@@ -1,0 +1,22 @@
+﻿<div class="experience-detail-container">
+    <h2 class="experience-detail_job-title saira-extra-condensed-bold">@SchoolName <span class="experience-detail_time muli-regular text-orange">@Time</span></h2>
+    <h3 class="experience-detail_company-name saira-extra-condensed-bold">@Degree</h3>
+    <p class="experience-detail_description saira-extra-condensed-bold">
+        @Major
+        <br />
+        GPA: @GPA
+    </p>
+</div>
+
+@code {
+    [Parameter]
+    public required string SchoolName { get; set; }
+    [Parameter]
+    public required string Degree { get; set; }
+    [Parameter]
+    public required string Major { get; set; }
+    [Parameter]
+    public required string GPA { get; set; }
+    [Parameter]
+    public required string Time { get; set; }
+}
